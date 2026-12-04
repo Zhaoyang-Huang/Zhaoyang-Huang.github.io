@@ -17,7 +17,9 @@ doi: 10.1101/2025.02.04.636565
 #   url: https://www.biorxiv.org/content/early/2025/02/08/2025.02.04.636565
 
 # Mannual add
-featured: true
+featured: false
+_build:
+  list: local
 # url_pdf: https://www.biorxiv.org/content/early/2025/02/08/2025.02.04.636565.pdf
 url_code: https://github.com/cafe-release/cafe-release
 
