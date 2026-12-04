@@ -111,7 +111,7 @@ social:
     link: https://scholar.google.com/citations?user=0UClwSEAAAAJ
   - icon: github
     icon_pack: fab
-    link: https://github.com/HuangDDU
+    link: https://github.com/Zhaoyang-Huang
   # - icon: linkedin
   #   icon_pack: fab
   #   link: https://www.linkedin.com/
